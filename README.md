@@ -4,9 +4,9 @@
 iTop theme using the color palette for internet lovers
 <br>
 <br>
-	<a href="https://github.com/steffunky/steffunky-backoffice-uchu-nova-theme/stargazers"><img src="https://img.shields.io/github/stars/steffunky/steffunky-backoffice-uchu-nova-theme?colorA=fec9dd&colorB=b57690&style=for-the-badge"></a>
-	<a href="https://github.com/steffunky/steffunky-backoffice-uchu-nova-theme/issues"><img src="https://img.shields.io/github/issues/steffunky/steffunky-backoffice-uchu-nova-theme?colorA=fde59a&colorB=e4c254&style=for-the-badge"></a>
-	<a href="https://github.com/steffunky/steffunky-backoffice-uchu-nova-theme/contributors"><img src="https://img.shields.io/github/contributors/steffunky/steffunky-backoffice-uchu-nova-theme?colorA=c6abe8&colorB=692eb4&style=for-the-badge"></a>
+	<a href="https://github.com/steffunky/itop-backoffice-uchu-nova-theme/stargazers"><img src="https://img.shields.io/github/stars/steffunky/itop-backoffice-uchu-nova-theme?colorA=fec9dd&colorB=b57690&style=for-the-badge"></a>
+	<a href="https://github.com/steffunky/itop-backoffice-uchu-nova-theme/issues"><img src="https://img.shields.io/github/issues/steffunky/itop-backoffice-uchu-nova-theme?colorA=fde59a&colorB=e4c254&style=for-the-badge"></a>
+	<a href="https://github.com/steffunky/itop-backoffice-uchu-nova-theme/contributors"><img src="https://img.shields.io/github/contributors/steffunky/itop-backoffice-uchu-nova-theme?colorA=c6abe8&colorB=692eb4&style=for-the-badge"></a>
 </p>
 
 
