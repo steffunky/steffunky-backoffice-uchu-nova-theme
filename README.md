@@ -1,9 +1,13 @@
+<img src="https://raw.githubusercontent.com/NeverCease/uchu/refs/heads/primary/demo/asset/image/og.png"/>
+<h2 align="center">uchū theme for iTop</h2>
 <p align="center">
-    <img src="https://raw.githubusercontent.com/NeverCease/uchu/refs/heads/primary/demo/asset/image/og.png"/>
-    <h2 align="center">uchū theme for iTop</h2>
+iTop theme using the color palette for internet lovers
+<br>
+<br>
+	<a href="https://github.com/steffunky/steffunky-backoffice-uchu-nova-theme/stargazers"><img src="https://img.shields.io/github/stars/steffunky/steffunky-backoffice-uchu-nova-theme?colorA=fec9dd&colorB=b57690&style=for-the-badge"></a>
+	<a href="https://github.com/steffunky/steffunky-backoffice-uchu-nova-theme/issues"><img src="https://img.shields.io/github/issues/steffunky/steffunky-backoffice-uchu-nova-theme?colorA=fde59a&colorB=e4c254&style=for-the-badge"></a>
+	<a href="https://github.com/steffunky/steffunky-backoffice-uchu-nova-theme/contributors"><img src="https://img.shields.io/github/contributors/steffunky/steffunky-backoffice-uchu-nova-theme?colorA=c6abe8&colorB=692eb4&style=for-the-badge"></a>
 </p>
-
-<p align="center">iTop theme using the color palette for internet lovers</p>
 
 
 ## Usage
